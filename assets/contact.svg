@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" fill="none" role="img" aria-label="Telegram @waxecoder">
+  <title>Telegram @waxecoder</title>
+  
+  <defs>
+    <radialGradient id="contact-bg-radial" cx="50%" cy="46%" r="68%" fx="50%" fy="42%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="52%" stop-color="#f7f8fa"/>
+      <stop offset="86%" stop-color="#eff1f5"/>
+      <stop offset="100%" stop-color="#e8ebef"/>
+    </radialGradient>
+
+    <linearGradient id="contact-bg-vert" x1="0" y1="0" x2="0" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.55"/>
+      <stop offset="45%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#dfe3ea" stop-opacity="0.32"/>
+    </linearGradient>
+
+    <linearGradient id="contact-ghost" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#d5dae2" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#e6e9ef" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#cfd5df" stop-opacity="0.06"/>
+    </linearGradient>
+
+    <radialGradient id="contact-sq-base" cx="26%" cy="16%" r="95%">
+      <stop offset="0%" stop-color="#2c2f35"/>
+      <stop offset="18%" stop-color="#111316"/>
+      <stop offset="50%" stop-color="#030304"/>
+      <stop offset="86%" stop-color="#010102"/>
+      <stop offset="100%" stop-color="#16181c"/>
+    </radialGradient>
+
+    <radialGradient id="contact-sq-bounce" cx="84%" cy="90%" r="52%">
+      <stop offset="0%" stop-color="#60656e" stop-opacity="0.24"/>
+      <stop offset="48%" stop-color="#1f2226" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="contact-sq-sheen" x1="0%" y1="0%" x2="80%" y2="85%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.22"/>
+      <stop offset="28%" stop-color="#ffffff" stop-opacity="0.06"/>
+      <stop offset="55%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="86%" stop-color="#ffffff" stop-opacity="0.02"/>
+      <stop offset="100%" stop-color="#cfd4dc" stop-opacity="0.14"/>
+    </linearGradient>
+
+    <linearGradient id="contact-sweep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="42%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.18"/>
+      <stop offset="58%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="contact-sq-rim" x1="8%" y1="4%" x2="92%" y2="96%">
+      <stop offset="0%" stop-color="#f8f9fb" stop-opacity="0.92"/>
+      <stop offset="18%" stop-color="#b4b9c2" stop-opacity="0.58"/>
+      <stop offset="42%" stop-color="#26292e" stop-opacity="0.45"/>
+      <stop offset="68%" stop-color="#14161a" stop-opacity="0.55"/>
+      <stop offset="88%" stop-color="#8b919c" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#e2e6ec" stop-opacity="0.72"/>
+    </linearGradient>
+
+    <linearGradient id="contact-glyph" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="55%" stop-color="#f1f3f6"/>
+      <stop offset="100%" stop-color="#c4c9d1"/>
+    </linearGradient>
+
+    <linearGradient id="contact-glyph-alt" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#e9ecf0"/>
+      <stop offset="60%" stop-color="#d0d5dd"/>
+      <stop offset="100%" stop-color="#a6adb8"/>
+    </linearGradient>
+
+    <filter id="contact-blur-ghost" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2.5"/>
+    </filter>
+
+    <filter id="contact-floor-blur" x="-50%" y="-100%" width="200%" height="300%">
+      <feGaussianBlur stdDeviation="15"/>
+    </filter>
+
+    <filter id="contact-glyph-shadow" x="-25%" y="-25%" width="150%" height="160%">
+      <feDropShadow dx="0" dy="3" stdDeviation="3.2" flood-color="#000000" flood-opacity="0.65"/>
+    </filter>
+
+    <clipPath id="contact-card-clip">
+      <rect x="0.75" y="0.75" width="1198.5" height="358.5" rx="28"/>
+    </clipPath>
+  </defs>
+
+  <defs>
+    <clipPath id="contact-pill-clip">
+      <rect x="-207.8" y="-38.8" width="415.6" height="77.6" rx="25"/>
+    </clipPath>
+  </defs>
+  
+  <rect x="0.75" y="0.75" width="1198.5" height="358.5" rx="28" fill="url(#contact-bg-radial)" stroke="#e4e7ec" stroke-width="1.5"/>
+  <rect x="1" y="1" width="1198" height="358" rx="27.5" fill="url(#contact-bg-vert)"/>
+  <g clip-path="url(#contact-card-clip)">
+    <g filter="url(#contact-blur-ghost)" opacity="0.78">
+      <animateTransform attributeName="transform" type="translate"
+        values="0 0; 18 -10; 0 0; -14 8; 0 0"
+        keyTimes="0; 0.25; 0.5; 0.75; 1"
+        calcMode="spline" keySplines="0.42 0 0.58 1; 0.42 0 0.58 1; 0.42 0 0.58 1; 0.42 0 0.58 1"
+        dur="18s" repeatCount="indefinite"/>
+      
+      <path d="M-80 306.0 C120 162.0, 240 64.8, 420 -50 L540 -50 C340 86.39999999999999, 190 208.79999999999998, 20 400 Z" fill="url(#contact-ghost)"/>
+      <path d="M820 400 C990 187.20000000000002, 1120 79.2, 1290 -40 L1290 64.8 C1160 151.2, 1040 259.2, 950 400 Z" fill="url(#contact-ghost)"/>
+    </g>
+  </g>
+
+
+  <text x="600" y="102" text-anchor="middle" fill="#141920" font-family="'SF Pro Display', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="50" font-weight="800" letter-spacing="-1.2">Контакты</text>
+  <text x="600" y="146" text-anchor="middle" fill="#2f3742" font-family="'SF Pro Display', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="21.5" font-weight="500">Пиши в телеграм насчёт ботов, скриптов или сайтов</text>
+
+  <g transform="translate(600.0, 232.0)">
+    <ellipse cx="0" cy="54.0" rx="179.7" ry="14" fill="#0a0c10" filter="url(#contact-floor-blur)">
+      <animate attributeName="opacity"
+        values="0.40; 0.24; 0.40"
+        keyTimes="0; 0.5; 1" calcMode="spline" keySplines="0.42 0 0.58 1; 0.42 0 0.58 1"
+        dur="4.4s" repeatCount="indefinite"/>
+      <animate attributeName="rx"
+        values="183.9; 154.7; 183.9"
+        keyTimes="0; 0.5; 1" calcMode="spline" keySplines="0.42 0 0.58 1; 0.42 0 0.58 1"
+        dur="4.4s" repeatCount="indefinite"/>
+    </ellipse>
+
+    <g>
+      <animateTransform attributeName="transform" type="translate"
+        values="0 1.5; 0 -6; 0 1.5"
+        keyTimes="0; 0.5; 1" calcMode="spline" keySplines="0.42 0 0.58 1; 0.42 0 0.58 1"
+        dur="4.4s" repeatCount="indefinite"/>
+
+      <rect x="-209.0" y="-40.0" width="418" height="80" rx="26" fill="url(#contact-sq-base)"/>
+      <rect x="-207.8" y="-38.8" width="415.6" height="77.6" rx="25" fill="url(#contact-sq-bounce)"/>
+      <rect x="-207.8" y="-38.8" width="415.6" height="77.6" rx="25" fill="url(#contact-sq-sheen)"/>
+
+      <g clip-path="url(#contact-pill-clip)">
+        <g transform="rotate(-18)">
+          <rect x="-420" y="-120" width="180" height="240" fill="url(#contact-sweep)">
+            <animate attributeName="x"
+              values="-420; -420; 340; 340"
+              keyTimes="0; 0.5; 0.85; 1"
+              calcMode="spline" keySplines="0 0 1 1; 0.42 0 0.58 1; 0 0 1 1"
+              dur="5.6s" repeatCount="indefinite"/>
+          </rect>
+        </g>
+      </g>
+
+      <rect x="-209.0" y="-40.0" width="418" height="80" rx="26" fill="none" stroke="url(#contact-sq-rim)" stroke-width="2"/>
+
+      <g transform="translate(-3, 0)" filter="url(#contact-glyph-shadow)">
+        <path d="M-128 -11 L-156 0.2 C-157.6 0.8 -157.5 2.9 -155.9 3.5 L-148.6 6 L-134 -3.4 C-133.3 -3.9 -132.6 -3.1 -133.2 -2.6 L-145 8.4 L-145.5 15.1 C-144.7 15.1 -144.3 14.7 -143.8 14.2 L-139.9 10.4 L-132.4 15.9 C-131.1 16.7 -130.1 16.2 -129.7 14.6 L-125.3 -8.6 C-124.9 -10.5 -126.1 -11.7 -128 -11 Z" fill="url(#contact-glyph)"/>
+        <text x="-106" y="10" fill="url(#contact-glyph)" font-family="'SF Pro Display', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="27" font-weight="700" letter-spacing="-0.5">Telegram @waxecoder</text>
+      </g>
+    </g>
+  </g>
+
+  <text x="600" y="324" text-anchor="middle" fill="#7a828e" font-family="'SF Pro Display', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="500">github.com/waxedev</text>
+</svg>
